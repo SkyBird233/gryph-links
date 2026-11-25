@@ -14,19 +14,19 @@
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/arknights)
 
 ## Endfield
-![Endfield date](https://img.shields.io/date/1792017978?label=Updated)
-![Endfield auth_key date](https://img.shields.io/date/1794616260?label=auth_key)
+![Endfield date](https://img.shields.io/date/1795576374?label=Updated)
+![Endfield auth_key date](https://img.shields.io/date/1795576374?label=auth_key)
 - Stable link: https://launcher.hypergryph.com/game/latest/6LL0KJuqHBVz33WK/1/1
-- Direct link: https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.6/package/1/1/Android/1.6.4_zalKK5GCVQUtfKG1/endfield-hg-1-1.6.4.apk?auth_key=1794616256-8c3f69ff431a4746855c74e99f164dda-0-2e3f47fa51da4f4be69b510bea72e7ce
+- Direct link: https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/package/1/1/Android/1.7.2_78WBZZcd67UWVkuT/endfield-hg-1-1.7.2.apk?auth_key=1795576368-21518d9bfefa4fab8d6bcc31beb6e6f7-0-8c71a03ac6ba2725d9fd6c009cdf0292
     - 鹰角会在返回的 302 location 中附加时间有关的 authkey，但是似乎有效期较长，有待观察
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield)
 
 ## Endfield Cloud
-![Endfield Cloud date](https://img.shields.io/date/1792017978?label=Updated)
-![Endfield Cloud auth_key date](https://img.shields.io/date/1794616261?label=auth_key)
+![Endfield Cloud date](https://img.shields.io/date/1795576374?label=Updated)
+![Endfield Cloud auth_key date](https://img.shields.io/date/1795576374?label=auth_key)
 - Stable link: https://launcher.hypergryph.com/game/latest/EjOB8xSdBmtLnzCX/1/1
-- Direct link: https://cloud-beyond.hycdn.cn/EjOB8xSdBmtLnzCX/1.6/package/1/1/Android/1.6.0_CoC6YFsGrFMESbYH/EndfieldCloud-1-1.6.0.apk?auth_key=1794616257-fad59cba05334585aaea9abc3ee98582-0-03628fbb270c9d708148bdfc448fb934
+- Direct link: https://cloud-beyond.hycdn.cn/EjOB8xSdBmtLnzCX/1.7/package/1/1/Android/1.7.0_cBafLRMMPmnxA6a0/EndfieldCloud-1-1.7.0.apk?auth_key=1795576371-4b04626b79c945f0a5c5290a24755845-0-d87129d74d658aded475522bbd703ec1
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield_cloud
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield_cloud)
 
