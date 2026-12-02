@@ -7,9 +7,9 @@
 ---
 
 ## Arknights
-![Arknights date](https://img.shields.io/date/1793501885?label=Updated)
+![Arknights date](https://img.shields.io/date/1796217583?label=Updated)
 - Stable link: https://ak.hypergryph.com/downloads/android_lastest
-- Direct link: https://ak.hycdn.cn/GzD1CpaWgmSq1wew/79.0/package/1/1/Android/79.0.0_R4C8v7EmosKsRK1Q/arknights-hg-2791.apk
+- Direct link: https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/package/1/1/Android/80.0.0_sb09HDzirMNDNcQN/arknights-hg-2801.apk
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/arknights
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/arknights)
 
@@ -31,7 +31,7 @@
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield_cloud)
 
 ## Skland
-![Skland date](https://img.shields.io/date/1794893536?label=Updated)
-- Direct link: https://bbs.hycdn.cn/public/skland/others/download/lastest/312308fb3de814a239ba30198e33a3e3.apk
+![Skland date](https://img.shields.io/date/1796217700?label=Updated)
+- Direct link: https://bbs.hycdn.cn/public/skland/others/download/lastest/819985c6fba3ffe01d38ae7cf007cc4c.apk
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/skland
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/skland)
