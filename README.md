@@ -7,7 +7,7 @@
 ---
 
 ## Arknights
-![Arknights date](https://img.shields.io/date/1796217583?label=Updated)
+![Arknights date](https://img.shields.io/date/1796217700?label=Updated)
 - Stable link: https://ak.hypergryph.com/downloads/android_lastest
 - Direct link: https://ak.hycdn.cn/GzD1CpaWgmSq1wew/80.0/package/1/1/Android/80.0.0_sb09HDzirMNDNcQN/arknights-hg-2801.apk
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/arknights
