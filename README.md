@@ -31,7 +31,7 @@
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield_cloud)
 
 ## Skland
-![Skland date](https://img.shields.io/date/1796217700?label=Updated)
-- Direct link: https://bbs.hycdn.cn/public/skland/others/download/lastest/819985c6fba3ffe01d38ae7cf007cc4c.apk
+![Skland date](https://img.shields.io/date/1797355493?label=Updated)
+- Direct link: https://bbs.hycdn.cn/public/skland/others/download/lastest/99b5382befaded09eced3fc2897f2616.apk
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/skland
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/skland)
