@@ -15,18 +15,18 @@
 
 ## Endfield
 ![Endfield date](https://img.shields.io/date/1795576374?label=Updated)
-![Endfield auth_key date](https://img.shields.io/date/1795576374?label=auth_key)
+![Endfield auth_key date](https://img.shields.io/date/1798170133?label=auth_key)
 - Stable link: https://launcher.hypergryph.com/game/latest/6LL0KJuqHBVz33WK/1/1
-- Direct link: https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/package/1/1/Android/1.7.2_78WBZZcd67UWVkuT/endfield-hg-1-1.7.2.apk?auth_key=1795576368-21518d9bfefa4fab8d6bcc31beb6e6f7-0-8c71a03ac6ba2725d9fd6c009cdf0292
+- Direct link: https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/package/1/1/Android/1.7.2_78WBZZcd67UWVkuT/endfield-hg-1-1.7.2.apk?auth_key=1798170129-6565b411df904bbbbd4bc569dcd0f132-0-60cb9d873ad66d77cdbf0a08dc76b8f6
     - 鹰角会在返回的 302 location 中附加时间有关的 authkey，但是似乎有效期较长，有待观察
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield)
 
 ## Endfield Cloud
 ![Endfield Cloud date](https://img.shields.io/date/1795576374?label=Updated)
-![Endfield Cloud auth_key date](https://img.shields.io/date/1795576374?label=auth_key)
+![Endfield Cloud auth_key date](https://img.shields.io/date/1798170134?label=auth_key)
 - Stable link: https://launcher.hypergryph.com/game/latest/EjOB8xSdBmtLnzCX/1/1
-- Direct link: https://cloud-beyond.hycdn.cn/EjOB8xSdBmtLnzCX/1.7/package/1/1/Android/1.7.0_cBafLRMMPmnxA6a0/EndfieldCloud-1-1.7.0.apk?auth_key=1795576371-4b04626b79c945f0a5c5290a24755845-0-d87129d74d658aded475522bbd703ec1
+- Direct link: https://cloud-beyond.hycdn.cn/EjOB8xSdBmtLnzCX/1.7/package/1/1/Android/1.7.0_cBafLRMMPmnxA6a0/EndfieldCloud-1-1.7.0.apk?auth_key=1798170130-0716a2ea4fcc43a5b5dae63ad5cb2b1e-0-9cd98acb36605b9dfe398ad00e7822e5
 - Tracking link: https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield_cloud
 - Obtanium: [Click to add](https://apps.obtainium.imranr.dev/redirect.html?r=obtainium://add/https://raw.githubusercontent.com/SkyBird233/gryph-links/main/links/endfield_cloud)
 
